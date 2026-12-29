@@ -25,7 +25,9 @@
     "lib/types",
     "cordis.patch.yml",
     "scripts/build.sh",
-    "scripts/fix-patch.mjs"
+    "scripts/fix-patch.mjs",
+    "THIRD-PARTY-NOTICES.md",
+    "licenses"
   ],
   "license": "BSD-3-Clause",
   "dsh": {
