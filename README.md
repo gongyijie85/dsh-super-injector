@@ -251,3 +251,7 @@ minimal 99/96 vs standard 91 vs 两阶段 98/99、触发机制微探针、轨迹
 
 **仓库**：https://github.com/yjh051108/dsh-super-injector
 **Release**：https://github.com/yjh051108/dsh-super-injector/releases
+
+## License and third-party notices
+
+Original code: BSD-3-Clause, see [LICENSE](LICENSE). The MIT-licensed upstream filtering/preset work has separate original copyright and permission notices in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). These files are retained in package distributions.
